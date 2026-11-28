@@ -21,7 +21,12 @@ O usuário informa o peso e a altura, e o sistema calcula o IMC + a classificaç
 
 - HTML5
 - CSS3
-- JavaScript 
+- JavaScript
+
+## 🚀 Como executar
+
+1. Clone o repositório:
+   ## 🚀 Como executar
 
 
 
