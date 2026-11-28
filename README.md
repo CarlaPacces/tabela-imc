@@ -25,8 +25,7 @@ O usuário informa o peso e a altura, e o sistema calcula o IMC + a classificaç
 
 ## 🚀 Como executar
 
-1. Clone o repositório:
-   ## 🚀 Como executar
+   https://github.com/CarlaPacces/tabela-imc.git
 
 
 
