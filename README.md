@@ -23,6 +23,10 @@ O usuário informa o peso e a altura, e o sistema calcula o IMC + a classificaç
 - CSS3
 - JavaScript
 
+# 🎯 Objetivo do projeto
+
+Projeto desenvolvido para fins de estudo, uma oportunidade de colocar em prática meus conhecimentos e demonstrar minha evolução na área de tecnologia.
+
 ## 🚀 Como executar
 
    https://github.com/CarlaPacces/tabela-imc.git
